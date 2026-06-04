@@ -473,11 +473,22 @@ Thumbs.db
 
 ---
 
-# Credits
-https://github.com/yt-dlp/yt-dlphttps://github.com/yt-dlp/yt-dlp
+# 🙏 Acknowledgements
 
+This project would not be possible without the incredible work of the open-source community.
+
+Special thanks to the creators and maintainers of:
+
+- 🎵 yt-dlp — Media downloading and extraction
+- 🤖 Audio Separator — AI-powered audio stem separation
+- 🎬 FFmpeg — Media processing and conversion
+- 🧠 ONNX Runtime — High-performance AI model inference
+- 🐍 Python — Backend processing
+- 🟢 Node.js — Application runtime
+
+Their work makes projects like this possible.
+
+Please consider supporting these projects and their contributors.
 ---
 
-# 📜 License
 
-MIT License
