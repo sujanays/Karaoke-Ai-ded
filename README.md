@@ -473,6 +473,35 @@ Thumbs.db
 
 ---
 
+> **📝 Note**
+>
+> After the initial setup is complete and the required AI model has been downloaded, stem extraction works entirely **offline**.
+>
+> Internet access is only required for:
+>
+> * Downloading media via `yt-dlp`
+> * Downloading AI separation models during their first use
+>
+> Once `song.mp3` has been downloaded and the model is available locally, the application can generate:
+>
+> * 🎤 Vocals
+> * 🎼 Instrumental
+>
+> completely on your local machine without an internet connection.
+>
+> **⏱️ Processing Time**
+>
+> Audio separation is performed locally using AI models. Processing time may vary depending on:
+>
+> * 💻 CPU performance
+> * 🎮 GPU availability and acceleration
+> * 🧠 Available RAM
+> * 💾 Storage speed
+> * 🎵 Audio duration
+> * 🤖 Selected AI model
+>
+> More powerful hardware will generally produce results faster, while longer audio files and larger models may require additional processing time.
+
 # 🙏 Acknowledgements
 
 This project would not be possible without the incredible work of the open-source community.
